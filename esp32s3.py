@@ -1,4 +1,5 @@
 #github test 13425130
+#1222
 import cv2, time, numpy as np
 URL = "http://192.168.3.1/stream"
 WIN = "ESP32-S3 CAM"
