@@ -4,6 +4,7 @@
 #1105
 #1121
 #1339
+#1224
 import cv2, time, numpy as np
 URL = "http://192.168.3.1/stream"
 WIN = "ESP32-S3 CAM"
